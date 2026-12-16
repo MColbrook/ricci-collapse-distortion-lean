@@ -1,0 +1,9 @@
+{
+  "requested": 8027,
+  "actual_reports": 8027,
+  "each_name_exactly_once": true,
+  "only_permitted_axioms": true,
+  "source_sha256": "b7d00818cea2a8d1613f720a34a16542de379203bad21f6d7c2706ce2fa200ae",
+  "log_sha256": "6f943af0275654a4715ea2cbee2b41eeaf2907e66ef0fc7f33e3dc1b44e86ef2",
+  "driver_sha256": "83d1fd8b6181201eff7e8b5cfe307b181cb94c1069c82ee8326b6c782630ea96"
+}

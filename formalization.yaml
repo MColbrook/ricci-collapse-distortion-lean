@@ -1,0 +1,561 @@
+# formalization.yaml v0.4
+version: v0.4
+classification:
+  arxiv:
+  - math.DG
+  - math.MG
+  msc2020:
+  - 53C21
+  - 53C23
+  - 51F30
+  - 46B85
+related_formalizations: []
+project:
+  name: 'Positive Ricci curvature, collapse, and Euclidean distortion: a Lean formalization'
+  description: A Lean formalization of the paper's 13 numbered results on positive Ricci curvature, collapse,
+    and embedding distortion, together with 32 supporting targets. The results include complete positive-Ricci
+    examples with no quasi-isometric embedding into Hilbert space, closed collapsing families and sharp
+    finite distortion estimates. The volume-dependent examples require any distortion bound in Eriksson-Bique's
+    Conjecture 1.11 to grow at least as c_d (log(1/v))^(1/4) as v tends to zero, for d >= 13. This is
+    a necessary lower growth bound; it does not resolve the conjecture.
+  authors:
+  - Matthew J. Colbrook
+  responsible_maintainers:
+  - Matthew J. Colbrook
+  license: MIT
+sources:
+- title: Positive Ricci curvature, collapse, and Euclidean distortion
+  authors:
+  - Matthew J. Colbrook
+  id: doi:10.5281/zenodo.24730549
+  type: paper
+  location: All 13 numbered results of the manuscript dated 1 December 2026; source correspondence in
+    audit/source_inventory.md.
+  relationship: formalizes
+  note: The manuscript is not distributed in this repository. Its supplied DOI is transcribed rather than
+    independently authenticated; exact source fingerprints are in ATTRIBUTION.md. The paper author confirms
+    that he checked the final Lean statements against the paper; evidence/author-statement-review.json
+    records this attestation.
+  license: unknown; supplied source is not relicensed
+  author_endorsement: participated
+- title: The Lean mathematical library (Mathlib), Lean v4.37.0-rc2
+  authors:
+  - The Mathlib community
+  id: https://github.com/leanprover-community/mathlib4/tree/a7bad5ae42e320dcf36ebf887120108d5239c727
+  type: formalization
+  relationship: background
+  license: Apache-2.0
+- title: 'Tau Ceti: Riemannian geometry and differential operators'
+  authors:
+  - The Tau Ceti contributors
+  id: https://github.com/TauCetiProject/TauCeti/tree/c7c4564a2d2b8569c6b0b754ab2de02515355909
+  type: formalization
+  relationship: adapts
+  license: Apache-2.0
+  note: Existing connection, curvature, Ricci, Hessian, local-isometry, sphere, warped-product, Hermite
+    and Gaussian proofs are reused. The adapted coercive metric constructor retains its original Apache-2.0
+    notice. Exact dependency revisions are in lake-manifest.json; attribution is in ATTRIBUTION.md and
+    source headers.
+status:
+  scope: All 13 numbered results and 32 supporting targets are proved and compared in the final local
+    45-target verification. Cited background and every informal intermediate assertion are not each separate
+    formalized results. Pointed convergence uses the explicit common-ambient radius-slack formulation
+    in Challenge.lean; no separate external GHSpace API equivalence is asserted. Sharp volume upper bounds
+    include actual construction existence and the stated exponents, without a matching lower asymptotic
+    claim.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: RicciVerification.Checked.source_lemma_2_1
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: RicciVerification.Checked.source_proposition_3_1
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: RicciVerification.Checked.source_lemma_3_2
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: RicciVerification.Checked.source_proposition_5_2
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: RicciVerification.Checked.source_proposition_5_1
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: RicciVerification.Checked.source_proposition_6_1
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: RicciVerification.Checked.source_theorem_1_1
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: RicciVerification.Checked.source_theorem_1_2
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: RicciVerification.Checked.source_theorem_1_3
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: RicciVerification.Checked.source_proposition_4_1
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: RicciVerification.Checked.source_corollary_5_3
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: RicciVerification.Checked.source_proposition_7_1
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: RicciVerification.Checked.source_corollary_7_2
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - GPT-6
+    framework: OpenAI Codex desktop with separate AI review roles
+    tool_setup: Lean v4.37.0-rc2; exact Mathlib and Tau Ceti Git pins in lake-manifest.json; proof-producing
+      norm_num, ring, field_simp, linarith and nlinarith; separate Challenge/Solution; standard sandboxed
+      Comparator with Lean, NanoDa and con-ron.
+    cost:
+      wall_time: Authoring total not tracked; actual check timings are in evidence.
+      spend_usd: Subscription usage; not tracked.
+      hardware: Windows workstation and authorized VT_Gauss Linux server.
+    prompting_notes: Preserve source hypotheses, domains, constants, quantifiers and joint witnesses.
+      Reuse checked proofs with attribution. Exclude unproved custom axioms, missing Solution proofs and
+      native-execution trust.
+  notes: Material Lean proof development, scripts, documentation and AI review records were generated
+    with GPT-6 assistance. Human authorship is credited to the paper author at his direction; this does
+    not imply manual authorship of every proof. The author separately attests to checking the final Lean
+    statements. Bounded AI reviews and kernel checks are recorded distinctly.
+fidelity:
+  divergences: No weakening of the 13 numbered source results is asserted. The exhaustive mathematical
+    inventory retains the original assumptions, dimensions, constants and conclusions. Explicit sufficient
+    thresholds and constants instantiate asymptotic source notation. Proposition 6.1 uses the displayed
+    common-ambient radius-slack convergence relation, actual Grushin completion and genuine L2/spherical
+    products; no external GHSpace API equivalence is asserted. See VERIFICATION.md for precise scope and
+    audit/source_inventory.md for source correspondence.
+review:
+  status: author-verified statements; separate bounded AI reviews
+  reviewers:
+  - Matthew J. Colbrook (paper author; human statement review)
+  - OpenAI Codex GPT-6 source inventory role (AI)
+  - OpenAI Codex GPT-6 mathematical review role (AI)
+  - OpenAI Codex GPT-6 Lean reuse and clarity role (AI)
+  notes: On 16 December 2026 the author confirmed that he checked the final Lean statements against the
+    paper, covering the 13 numbered results. This attestation is bound to the unchanged Challenge/Solution/config
+    hashes in evidence/author-statement-review.json. Independent AI reviews cover statement fidelity,
+    bounded proof correctness, clarity and provenance, with prior planning, own-authorship and imported-body
+    exclusions disclosed. Final-pair coverage combines prior complete reads and exact bounded changes;
+    no fresh full transitive AI audit or independent human peer review is claimed. See REVIEW.md and evidence/reviews/coverage.json.
+    A further direct AI statement audit by the primary assistant, with prior implementation involvement
+    disclosed, read the entire final Challenge and all 13 source statements. It found no mathematical
+    mismatch under the documented conventions and corrected source-line locators only; see audit/statement_fidelity.md
+    and evidence/statement-fidelity-review.json. This is not an additional independent reviewer or a new
+    human review.
+alignment:
+  namespace: RicciVerification.Checked
+  statements:
+  - source: 'Equation (2.1): original scalar definitions and domains'
+    lean: RicciVerification.Checked.scalar_domains
+    module: Solution
+    status: supporting lemma only
+    note: This is not a proof of a numbered geometric source result.
+  - source: 'Proof of Lemma 2.1: exact first derivatives'
+    lean: RicciVerification.Checked.scalar_derivatives
+    module: Solution
+    status: supporting lemma only
+    note: This is not a proof of a numbered geometric source result.
+  - source: 'Proof of Lemma 2.1: logarithmic derivatives, r != 0 for f'
+    lean: RicciVerification.Checked.scalar_ratios
+    module: Solution
+    status: supporting lemma only
+    note: This is not a proof of a numbered geometric source result.
+  - source: 'Proof of Lemma 2.1: coefficient bounds, L >= 100'
+    lean: RicciVerification.Checked.parameters
+    module: Solution
+    status: supporting lemma only
+    note: This is not a proof of a numbered geometric source result.
+  - source: 'Proof of Lemma 2.1: exact rational loss below 2.06'
+    lean: RicciVerification.Checked.radial_loss
+    module: Solution
+    status: supporting lemma only
+    note: This is not a proof of a numbered geometric source result.
+  - source: 'Equation (2.4): algebraic group coefficient bound 2.45 Q'
+    lean: RicciVerification.Checked.group_lower
+    module: Solution
+    status: supporting lemma only
+    note: This is not a proof of a numbered geometric source result.
+  - source: 'Proof of Lemma 2.1: horizontal coefficient expression'
+    lean: RicciVerification.Checked.horizontal_positive
+    module: Solution
+    status: supporting lemma only
+    note: This is not a proof of a numbered geometric source result.
+  - source: 'Proof of Lemma 2.1: central coefficient expression'
+    lean: RicciVerification.Checked.central_positive
+    module: Solution
+    status: supporting lemma only
+    note: This is not a proof of a numbered geometric source result.
+  - source: 'Proof of Lemma 2.1: radial coefficient expression'
+    lean: RicciVerification.Checked.radial_margin
+    module: Solution
+    status: supporting lemma only
+    note: This is not a proof of a numbered geometric source result.
+  - source: 'Proof of Lemma 2.1: substitute actual L(r) and v(r)'
+    lean: RicciVerification.Checked.radial_at_radius
+    module: Solution
+    status: supporting lemma only
+    note: This is not a proof of a numbered geometric source result.
+  - source: 'Section 2: concrete Heisenberg multiplication and inverse'
+    lean: RicciVerification.Checked.heisenberg_laws
+    module: Solution
+    status: supporting lemma only
+    note: This is not a proof of a numbered geometric source result.
+  - source: 'Section 3: Heisenberg dilation preserves multiplication'
+    lean: RicciVerification.Checked.dilation
+    module: Solution
+    status: supporting lemma only
+    note: This is not a proof of a numbered geometric source result.
+  - source: 'Introduction and Section 4: rectangle commutator central area'
+    lean: RicciVerification.Checked.rectangle
+    module: Solution
+    status: supporting lemma only
+    note: This is not a proof of a numbered geometric source result.
+  - source: 'Paragraph following Theorem 1.3: absorb QI additive error'
+    lean: RicciVerification.Checked.qi_pair
+    module: Solution
+    status: supporting lemma only
+    note: This is not a proof of a numbered geometric source result.
+  - source: 'Paragraph following Theorem 1.3: common-scale bound 4 A^2'
+    lean: RicciVerification.Checked.qi_distortion
+    module: Solution
+    status: supporting lemma only
+    note: This is not a proof of a numbered geometric source result.
+  - source: 'Section 7: abstract separated-configuration implication'
+    lean: RicciVerification.Checked.qi_obstruction
+    module: Solution
+    status: supporting lemma only
+    note: This is not a proof of a numbered geometric source result.
+  - source: 'Lemma 2.1: exact smooth complete metric and positive actual Ricci everywhere'
+    lean: RicciVerification.Checked.source_lemma_2_1
+    module: Solution
+    status: proved
+    note: Existence and a universal statement for every metric with the exact source tensor and genuine
+      complete path distance; metric uniqueness prevents vacuity or selecting an easier metric.
+  - source: 'Proposition 3.1: uniform horizontal and central ambient distances'
+    lean: RicciVerification.Checked.source_proposition_3_1
+    module: Solution
+    status: proved
+    note: Full source domains, every real t >= 2, all coordinates, absolute explicit two-sided constants.
+  - source: 'Lemma 3.2: uniform pair distances on the actual dilated integer word balls'
+    lean: RicciVerification.Checked.source_lemma_3_2
+    module: Solution
+    status: proved
+    note: All n >= 2 and every pair in the exact signed-generator word ball, including equal points, with
+      Euclidean H and explicit uniform constants.
+  - source: 'Appendix: complete Hilbert vertical inequality'
+    lean: RicciVerification.Checked.appendix_hilbert_vertical
+    module: Solution
+    status: supporting component proved
+    note: Every finitely supported map into any real or complex inner product space, all m and each j:Fin
+      m, with summability and absolute constant 4608.
+  - source: 'Proposition 4.1: complete Hilbert component'
+    lean: RicciVerification.Checked.hilbert_finite_obstruction
+    module: Solution
+    status: supporting component proved
+    note: One positive constant for all Hilbert dimensions, source p>=9, m=1 or 2, n>=2, exact-metric
+      pairs, maps and common positive scales. The original power-convex Banach clause is proved in a separate
+      selected target; the full arbitrary-measure L1 clause is now proved in source_proposition_4_1.
+  - source: 'Theorem 1.1: actual Hilbert nonembedding component'
+    lean: RicciVerification.Checked.hilbert_no_quasi_isometry
+    module: Solution
+    status: supporting component proved
+    note: Metric existence and a universal absence of source quasi-isometries into any real or complex
+      Hilbert target, without an assumed analytic obstruction. Selected Banach and 1<s<4 Ls no-QI targets
+      cover additional classes; the full arbitrary-measure L1 and moving/fixed limit clauses are now proved
+      in source_theorem_1_1.
+  - source: 'Source finite configurations: actual uniform cardinality growth'
+    lean: RicciVerification.Checked.finite_cardinality_growth
+    module: Solution
+    status: supporting component proved
+    note: Every p, m=1 or 2 and n>=2; finiteness and absolute lower/upper constants 1/(2*32^6), 3^5 for
+      n^(2m+2) on the literal source coordinate set.
+  - source: 'Source finite configurations: cardinalities diverge'
+    lean: RicciVerification.Checked.finite_cardinality_diverges
+    module: Solution
+    status: supporting component proved
+    note: Every p and m=1 or 2; the actual finite-set cardinality tends to infinity as n tends to infinity.
+  - source: 'Section 7: logarithmic cardinality reformulation'
+    lean: RicciVerification.Checked.finite_log_cardinality
+    module: Solution
+    status: supporting component proved
+    note: Every p, m=1 or 2 and n>=2; log n <= log card(E) <= 500 log n for the actual source configuration.
+  - source: 'Proposition 7.1: finite scalar Ls upper component'
+    lean: RicciVerification.Checked.finite_ls_upper
+    module: Solution
+    status: supporting component proved
+    note: One absolute positive constant for all finite 1<=s, p>=9, m=1 or 2, n>=2 and exact source metric
+      pairs. Actual real scalar Ls target and common positive scale; power max(0,1/max(2,s)-1/4). The
+      bounded m=1,s=1 endpoint is proved in its separate supporting target; source_proposition_7_1 now
+      also proves the m=2,s=1 arbitrary-measure lower endpoint. The selected finite_ls_lower retains all
+      finite 1<s<infinity lower powers.
+  - source: 'Proposition 5.1: compact geometry, normalization, volume and GH components'
+    lean: RicciVerification.Checked.compact_geometry_and_volume
+    module: Solution
+    status: supporting component proved
+    note: Actual exact gS, Ricci>=g/(2*S^2), full diameter bounds and normalization, canonical normalized
+      volume decay and sharp interval GH rates. The separate full source_proposition_5_1 target also proves
+      the pointed and growing finite-set clauses.
+  - source: 'Proposition 4.1: original power-convex Banach finite clause'
+    lean: RicciVerification.Checked.banach_finite_obstruction
+    module: Solution
+    status: supporting component proved
+    note: 2<=q<4, kappa>0, the original norm/unit-sphere modulus, every real Banach target and exact metric/source
+      configuration, c(q,kappa)>0 before all target/source parameters. The full source_proposition_4_1
+      now also proves the arbitrary-measure L1 clause.
+  - source: 'Theorem 1.1: original power-convex Banach no-QI component'
+    lean: RicciVerification.Checked.banach_no_quasi_isometry
+    module: Solution
+    status: supporting component proved
+    note: Same actual complete metric, every real Banach target with source power modulus and q<4; no
+      quasi-isometric map. The full geometric, L1 and pointed-limit clauses are now assembled in source_theorem_1_1.
+  - source: 'Corollary 7.2: Hilbert snowflake lower component'
+    lean: RicciVerification.Checked.hilbert_snowflake_obstruction
+    module: Solution
+    status: supporting component proved
+    note: One absolute c>0, every real/complex Hilbert target, alpha in [1/2,1), common scales, D>=c*(1-alpha)^(-1/4).
+      Assouad existence is proved in the separate whole-source target; source_corollary_7_2 now proves
+      the arbitrary-measure L1 lower half.
+  - source: 'Proposition 5.2: full compact comparison result'
+    lean: RicciVerification.Checked.source_proposition_5_2
+    module: Solution
+    status: proved
+    note: Exact kS on the fixed sphere product, global nonnegative sectional curvature including poles,
+      normalized Ricci>=pi^2/2, embedding into R^(d+2) with distortion<=3, and both gS/kS sharp interval
+      GH rates. Existence plus universal exact metric presentations; p>=9,m=1 or2,S>=16.
+  - source: 'Proposition 7.1: finite scalar Ls sharp lower component'
+    lean: RicciVerification.Checked.finite_ls_lower
+    module: Solution
+    status: supporting component proved
+    note: Every finite 1<s<infinity, arbitrary measure, c(s)>0 fixed before target/source parameters,
+      exponent max(0,1/max(2,s)-1/4). The bounded m=1,L1 upper endpoint is separately compared; the m=2,L1
+      lower endpoint is now proved in the full source_proposition_7_1.
+  - source: 'Theorem 1.1: scalar Ls no-QI component'
+    lean: RicciVerification.Checked.ls_no_quasi_isometry
+    module: Solution
+    status: supporting component proved
+    note: Every arbitrary-measure scalar real Ls, 1<s<4, and same exact complete source metric. No endpoint
+      or full numbered result is inferred.
+  - source: 'Proposition 5.1: full compact models and convergence'
+    lean: RicciVerification.Checked.source_proposition_5_1
+    module: Solution
+    status: proved
+    note: One exact compact family for every p>=9,m=1 or2; true all-order pointed pullbacks at the fixed
+      pole and Hopf unit basis, actual open inverse charts and all bounded-ball ambient convergence; S=n^32
+      same-pole injective finite images with eventual distortion below every D>1; actual normalized volume
+      tends to zero and sharp interval GH convergence. The sharper auxiliary volume rate is not asserted.
+  - source: 'Proposition7.1: exceptional actual scalar L1 upper endpoint, m=1'
+    lean: RicciVerification.Checked.finite_l1_upper_m1
+    module: Solution
+    status: supporting component proved
+    note: One literal real scalar L1 measure target and positive absolute C fixed before every p>=9,n>=2
+      and exact source metric pair; actual dilated signed-generator E_1,n, actual map and one common positive
+      pair scale. The positive lower bound implies injectivity. This is the bounded upper endpoint; the
+      full source_proposition_7_1 now includes the proved m=2 arbitrary-measure L1 lower bound.
+  - source: 'Section6 doubling background and Corollary7.2: whole-source snowflake existence'
+    lean: RicciVerification.Checked.whole_source_snowflake_embedding
+    module: Solution
+    status: supporting component proved
+    note: Every p!=0, natural m and 0<alpha<1; finite dimension n and D>0 fixed before every exact source
+      metric presentation, actual whole-manifold injective map into literal standard Euclidean Fin n,
+      all-pair d^alpha<=dist<=D*d^alpha. Genuine all-center half-ball covers supply the constructive Assouad
+      proof. This existence target is distinct from the sharp arbitrary-measure m=2,L1 lower bound now
+      proved in source_corollary_7_2.
+  - source: 'Proposition 6.1: full displayed blowdown classification and uniform model embeddings'
+    lean: RicciVerification.Checked.source_proposition_6_1
+    module: Solution
+    status: proved
+    note: Proposition 6.1 uses the displayed common-ambient radius-slack convergence relation, actual
+      Grushin tensor/intrinsic distance and its metric completion, positive-ray boundary mark, exact L2/spherical
+      products, one constant before dimensions/radii, whole-original-sequence ratio cases, one strict
+      subsequence before every radius/error test, and exact occurrence scales. No separate external GHSpace-library
+      equivalence is asserted. All compatible exact Cartesian source metric presentations are retained;
+      no convergence or embedding conclusion is assumed.
+  - source: 'Section5 compact-family construction: sharp raw and diameter-normalized volume upper rates,
+      TeX lines479-484'
+    lean: RicciVerification.Checked.source_sharp_volume_bounds
+    module: Solution
+    status: supporting component proved
+    note: 'Sharp volume upper bounds are also compared: for every natural p,m, positive dimension-dependent
+      constants precede all real S>=1 and every exact compatible source tensor/path metric and actual
+      diameter normalization. Actual construction existence is included. Raw exponent (p+m+3)/2 and normalized
+      exponent -(p+3m+1)/2 use dimension p+2m+2. No volume-bound premise or matching lower asymptotic
+      is asserted.'
+  - source: 'Theorem1.1: full complete positive-Ricci examples and all pointed-limit embeddings'
+    lean: RicciVerification.Checked.source_theorem_1_1
+    module: Solution
+    status: proved
+    note: Literal Euclidean d>=13,p=d-4 for m=1, and d>=15,p=d-6 for m=2; actual complete smooth positive-Ricci
+      metric and path distance, no quasi-isometric embedding into any real/complex Hilbert target, and
+      for m=2 any arbitrary-measure scalar L1 target on the same example. One absolute Euclidean limit-embedding
+      constant precedes dimensions and every proper moving-basepoint limit; a fixed-basepoint target exists
+      along the full sequence in the displayed common-ambient relation. No external GHSpace equivalence
+      is asserted.
+  - source: 'Theorem1.2: full closed sequences with common projections and same finite fibres'
+    lean: RicciVerification.Checked.source_theorem_1_2
+    module: Solution
+    status: proved
+    note: The exact dimension-indexed sphere products carry the same g/h families with diameter1 and Ricci>=pi^2/2.
+      Both actual meridian projections approximate the interval; actual GH distances are positive, tend
+      to zero and are comparable. Comparison metrics have nonnegative sectional curvature and injective
+      R^(d+2) distortion-three maps. The same finite zero-fibre sets have diameter o(delta) and Hilbert
+      lower bounds; for d>=15 these same sets and metrics also have arbitrary-measure L1 lower bounds.
+  - source: 'Theorem1.3: same chosen examples and same escaping finite configurations'
+    lean: RicciVerification.Checked.source_theorem_1_3
+    module: Solution
+    status: proved
+    note: One actual choice simultaneously supplies the full main example and finite subsets. Cardinalities
+      and minimum distinct-point distances diverge; Hilbert upper and arbitrary-dimensional lower distortion
+      match (log card)^(1/4), and for d>=15 the same subsets also have matching arbitrary-measure L1 lower
+      and literal-target upper bounds. Constants precede all source and target choices.
+  - source: 'Proposition 4.1: original power-convex Banach and arbitrary-measure H5 L1 lower bounds'
+    lean: RicciVerification.Checked.source_proposition_4_1
+    module: Solution
+    status: proved
+    note: For 2<=q<4 and kappa>0, one c(q,kappa)>0 precedes every real Banach target with the original
+      unit-sphere modulus, all p>=9,m=1 or2,n>=2 and exact source metrics, with exponent1/q-1/4. A separate
+      absolute positive constant precedes every arbitrary measure and H5 L1 map, with exponent1/4. Original
+      ambient metrics and common positive pair scales are retained.
+  - source: 'Corollary 5.3: strict all-centre volume and joint Hilbert/L1 obstruction'
+    lean: RicciVerification.Checked.source_corollary_5_3
+    module: Solution
+    status: proved
+    note: For every d>=13 and all sufficiently small v>0, one closed diameter-one metric has Ricci>=pi^2/2
+      and actual Riemannian unit-ball volume strictly greater than v at every centre. Its Hilbert distortion
+      has the logarithmic lower bound; for d>=15 the same metric also has the arbitrary-measure L1 lower
+      bound. Standard distortion domain D>=1 and common positive pair scale are explicit.
+  - source: 'Proposition 7.1: full finite Ls profile and distinct L1 endpoints'
+    lean: RicciVerification.Checked.source_proposition_7_1
+    module: Solution
+    status: proved
+    note: For each finite 1<s<infinity, constants depending only on s precede all source parameters and
+      arbitrary lower-bound measure targets; exponent max(0,1/max(2,s)-1/4). The exceptional m=1,L1 endpoint
+      is uniformly bounded above and below, while m=2,L1 has exponent1/4 on the same actual finite configurations.
+      Both upper and lower conclusions are included.
+  - source: 'Corollary 7.2: whole-model Hilbert and arbitrary-measure L1 snowflake lower bounds'
+    lean: RicciVerification.Checked.source_corollary_7_2
+    module: Solution
+    status: proved
+    note: Positive absolute constants precede all p>=9, both m for real/complex Hilbert targets, every
+      arbitrary-measure L1 target for m=2, and every alpha in[1/2,1). Actual whole-source snowflake pair
+      bounds force distortion at least c*(1-alpha)^(-1/4). The separate whole_source_snowflake_embedding
+      target supplies constructive existence, not these lower bounds.
+acknowledgements: The Mathlib and Tau Ceti communities, and the upstream Lean, Comparator, NanoDa and
+  con-ron authors. Reused and adapted proofs retain source attribution and Apache-2.0 notices; no unproved
+  literature result is assumed as an axiom.
+verification:
+  local_check_date: '2026-12-16'
+  hosted_palomar_verification: false
+  toolchain: leanprover/lean4:v4.37.0-rc2
+  permitted_axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  comparator_configuration: comparator.json
+  compared_targets: 45
+  numbered_results: 13
+  supporting_targets: 32
+  independent_kernels:
+  - Lean default kernel
+  - NanoDa
+  - con-ron
+  conron_accepted_declarations: 102567
+  actual_axiom_reports: 8027
+  negative_control: paperL changed from 100 to 99; expected definition-mismatch rejection observed.
+  proof_inputs: evidence/proof-inputs.json
+  actual_commands_and_output: VERIFICATION.md and evidence/
+  reproduction: python3 scripts/check_repository.py; python3 scripts/verify.py all
+  packaging_note: The upload folder retains the exact accepted Lean and four configuration inputs. Only
+    documentation, authorship/review metadata, evidence curation and repository preparation changed. No
+    proof or kernel replay was repeated for packaging.
+  statement_fidelity_review: audit/statement_fidelity.md and evidence/statement-fidelity-review.json
+  proof_inputs_changed_by_statement_review: false

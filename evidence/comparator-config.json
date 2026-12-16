@@ -1,0 +1,65 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "RicciVerification.Checked.scalar_domains",
+    "RicciVerification.Checked.scalar_derivatives",
+    "RicciVerification.Checked.scalar_ratios",
+    "RicciVerification.Checked.parameters",
+    "RicciVerification.Checked.radial_loss",
+    "RicciVerification.Checked.group_lower",
+    "RicciVerification.Checked.horizontal_positive",
+    "RicciVerification.Checked.central_positive",
+    "RicciVerification.Checked.radial_margin",
+    "RicciVerification.Checked.radial_at_radius",
+    "RicciVerification.Checked.heisenberg_laws",
+    "RicciVerification.Checked.dilation",
+    "RicciVerification.Checked.rectangle",
+    "RicciVerification.Checked.qi_pair",
+    "RicciVerification.Checked.qi_distortion",
+    "RicciVerification.Checked.qi_obstruction",
+    "RicciVerification.Checked.source_proposition_3_1",
+    "RicciVerification.Checked.source_lemma_2_1",
+    "RicciVerification.Checked.source_lemma_3_2",
+    "RicciVerification.Checked.appendix_hilbert_vertical",
+    "RicciVerification.Checked.hilbert_finite_obstruction",
+    "RicciVerification.Checked.hilbert_no_quasi_isometry",
+    "RicciVerification.Checked.finite_cardinality_growth",
+    "RicciVerification.Checked.finite_cardinality_diverges",
+    "RicciVerification.Checked.finite_log_cardinality",
+    "RicciVerification.Checked.finite_ls_upper",
+    "RicciVerification.Checked.compact_geometry_and_volume",
+    "RicciVerification.Checked.banach_finite_obstruction",
+    "RicciVerification.Checked.banach_no_quasi_isometry",
+    "RicciVerification.Checked.hilbert_snowflake_obstruction",
+    "RicciVerification.Checked.source_proposition_5_2",
+    "RicciVerification.Checked.finite_ls_lower",
+    "RicciVerification.Checked.ls_no_quasi_isometry",
+    "RicciVerification.Checked.source_proposition_5_1",
+    "RicciVerification.Checked.finite_l1_upper_m1",
+    "RicciVerification.Checked.whole_source_snowflake_embedding",
+    "RicciVerification.Checked.source_proposition_6_1",
+    "RicciVerification.Checked.source_sharp_volume_bounds",
+    "RicciVerification.Checked.source_theorem_1_1",
+    "RicciVerification.Checked.source_theorem_1_2",
+    "RicciVerification.Checked.source_theorem_1_3",
+    "RicciVerification.Checked.source_proposition_4_1",
+    "RicciVerification.Checked.source_corollary_5_3",
+    "RicciVerification.Checked.source_proposition_7_1",
+    "RicciVerification.Checked.source_corollary_7_2"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/geometry-elan/toolchains/leanprover--lean4---v4.37.0-rc2/bin/nanoda_bin"
+    ],
+    "con-ron": [
+      "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/geometry-elan/toolchains/leanprover--lean4---v4.37.0-rc2/bin/con-ron"
+    ]
+  }
+}

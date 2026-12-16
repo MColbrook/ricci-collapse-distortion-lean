@@ -1,0 +1,7 @@
+{
+  "expected_rejection_observed": true,
+  "comparator_exit_code": 1,
+  "perturbation": "paperL additive constant 100 -> 99",
+  "definition_holes": [],
+  "positive_check_is_separate": true
+}

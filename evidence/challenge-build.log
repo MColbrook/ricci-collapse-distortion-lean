@@ -1,0 +1,65 @@
+UTC: 2026-12-16T15:43:48.039321+00:00
+CWD: /home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern
+TOOLCHAIN: leanprover/lean4:v4.37.0-rc2
+$ /home/mjc249/ricci_palomar_verification_2026_12_12/.lake/geometry-elan/toolchains/leanprover--lean4---v4.37.0-rc2/bin/lake build Challenge
+LEAN_NUM_THREADS=16; RLIMIT_NOFILE=(16384, 1048576)
+⚠ [10915/10917] Built Challenge (43s)
+warning: Challenge.lean:317:211: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Challenge.lean:347:0: Definition `RicciVerification.BlowdownSubmission.completedMetric` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: Challenge.lean:356:0: Definition `RicciVerification.BlowdownSubmission.yMetric` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: Challenge.lean:631:95: declaration uses `sorry`
+warning: Challenge.lean:635:77: declaration uses `sorry`
+warning: Challenge.lean:641:84: declaration uses `sorry`
+warning: Challenge.lean:646:80: declaration uses `sorry`
+warning: Challenge.lean:653:82: declaration uses `sorry`
+warning: Challenge.lean:656:77: declaration uses `sorry`
+warning: Challenge.lean:661:93: declaration uses `sorry`
+warning: Challenge.lean:666:90: declaration uses `sorry`
+warning: Challenge.lean:671:73: declaration uses `sorry`
+warning: Challenge.lean:676:144: declaration uses `sorry`
+warning: Challenge.lean:680:88: declaration uses `sorry`
+warning: Challenge.lean:687:74: declaration uses `sorry`
+warning: Challenge.lean:691:94: declaration uses `sorry`
+warning: Challenge.lean:695:89: declaration uses `sorry`
+warning: Challenge.lean:703:88: declaration uses `sorry`
+warning: Challenge.lean:710:98: declaration uses `sorry`
+warning: Challenge.lean:721:217: declaration uses `sorry`
+warning: Challenge.lean:729:154: declaration uses `sorry`
+warning: Challenge.lean:737:151: declaration uses `sorry`
+warning: Challenge.lean:745:154: declaration uses `sorry`
+warning: Challenge.lean:761:402: declaration uses `sorry`
+warning: Challenge.lean:779:236: declaration uses `sorry`
+warning: Challenge.lean:792:161: declaration uses `sorry`
+warning: Challenge.lean:800:83: declaration uses `sorry`
+warning: Challenge.lean:805:89: declaration uses `sorry`
+warning: Challenge.lean:812:381: declaration uses `sorry`
+warning: Challenge.lean:830:166: declaration uses `sorry`
+warning: Challenge.lean:844:105: declaration uses `sorry`
+warning: Challenge.lean:857:91: declaration uses `sorry`
+warning: Challenge.lean:867:91: declaration uses `sorry`
+warning: Challenge.lean:883:156: declaration uses `sorry`
+warning: Challenge.lean:901:107: declaration uses `sorry`
+warning: Challenge.lean:914:81: declaration uses `sorry`
+warning: Challenge.lean:924:166: declaration uses `sorry`
+warning: Challenge.lean:927:85: declaration uses `sorry`
+warning: Challenge.lean:941:110: declaration uses `sorry`
+warning: Challenge.lean:949:164: declaration uses `sorry`
+warning: Challenge.lean:955:8: declaration uses `sorry`
+warning: Challenge.lean:969:8: declaration uses `sorry`
+warning: Challenge.lean:971:8: declaration uses `sorry`
+warning: Challenge.lean:973:8: declaration uses `sorry`
+warning: Challenge.lean:975:8: declaration uses `sorry`
+warning: Challenge.lean:977:8: declaration uses `sorry`
+warning: Challenge.lean:979:8: declaration uses `sorry`
+warning: Challenge.lean:981:8: declaration uses `sorry`
+Build completed successfully (10917 jobs).
+
+EXIT CODE: 0
+ELAPSED SECONDS: 56.868

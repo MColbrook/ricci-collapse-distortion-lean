@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: Please cite this Lean formalization and the mathematical paper identified
+  in REFERENCES.md.
+title: 'Positive Ricci curvature, collapse, and Euclidean distortion: a Lean formalization'
+type: software
+authors:
+- family-names: Colbrook
+  given-names: Matthew J.
+version: 0.1.0
+license: MIT

@@ -1,0 +1,69 @@
+{
+  "description": "Source-only curation of the final successful local verification, not a fresh proof run.",
+  "date": "2026-12-16",
+  "targets": 45,
+  "numbered_results": 13,
+  "supporting_targets": 32,
+  "lean_sources_and_pins_unchanged": true,
+  "original_snapshot_sha256": "d4ee25080f9c4dc5b29d0367b1e42ea41de8ec09645889c96ec236acf2e931f9",
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "scripts/run_checked.py",
+        "build",
+        "Challenge"
+      ],
+      "exit_code": 0,
+      "seconds": 56.948
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/run_checked.py",
+        "axioms"
+      ],
+      "exit_code": 0,
+      "seconds": 31.482,
+      "reused_from_snapshot_sha256": "a97c99ca316514041b8b020dfb7f3317462cb329720867fd9dc4312152fb532d"
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/run_checked.py",
+        "comparator"
+      ],
+      "exit_code": 0,
+      "seconds": 1006.346
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/negative_control.py"
+      ],
+      "exit_code": 0,
+      "seconds": 336.078
+    }
+  ],
+  "axioms_reused_under_exact_source_and_log_guards": true,
+  "axioms_log_sha256": "6f943af0275654a4715ea2cbee2b41eeaf2907e66ef0fc7f33e3dc1b44e86ef2",
+  "conron_accepted_declarations": 102567,
+  "independent_kernel_acceptance": [
+    "Lean default kernel",
+    "NanoDa",
+    "con-ron"
+  ],
+  "negative_control_rejection_observed": true,
+  "actual_output_sha256": {
+    "evidence/comparator.log": "cb81ced4734de033aa025d9fd8b5baa0e8989fd3e947abc999e40de917207cbf",
+    "evidence/comparator-config.json": "300fb51e80067d212ce41cea561c60f48bbcf048f698456d14567a4e209f6909",
+    "evidence/axioms.log": "6f943af0275654a4715ea2cbee2b41eeaf2907e66ef0fc7f33e3dc1b44e86ef2",
+    "evidence/axiom-report-validation.json": "61beec1fcd444c4f943366236520f99a9aa78ec6fc756bd20a7b90d8f5262528",
+    "evidence/challenge-build.log": "a498206fc90c6ed2a6172542c61ac19b1ae8deb7feead721c7ce67aecd274469",
+    "evidence/negative-control.log": "c06a0e3a888491f249d84ae06968fb5575f4b948c2a57dfa85c768285dfd667a",
+    "evidence/negative-control.json": "47e8eb9f34587cbce11acbe67392672ab32fa65aab81191c51007cfa0745b6ce",
+    "evidence/environment.json": "19a74f8663651390fdcfdf5aa777086f55c228bb69e1bf2db6868ded61537d44",
+    "evidence/validated-solution-export.json": "9f53b262a6705d549307c9cf19b150bb1ca8a729d4d380289ea3fbb1db8e475e"
+  },
+  "note": "The final Challenge build and Comparator run checked the final pair. The successful unchanged Solution/AX objects and actual AX execution were reused after the Challenge-only repair. The repository contains no compiled objects or raw exports, and only the current successful checking evidence and expected negative control are distributed."
+}

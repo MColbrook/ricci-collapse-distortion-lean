@@ -1,0 +1,60 @@
+{
+  "description": "Curated final-pair AI review coverage; original report bytes are retained for the three final role reports.",
+  "ai_authored": true,
+  "original_review_gate_sha256": "bba1aeabcf3563e6c0cd81721699a78a7cc13f449160187db624cca5908cecb9",
+  "files": {
+    "Challenge.lean": "70c2d21aeac90823f70e24f2fe0f8ac12ac3ac104f9760e58a7604b6bd7d1367",
+    "Solution.lean": "7d0272d8c50dabc5dac2389840ba0946210c498bc5d6e660dc946a79a5158e2e",
+    "comparator.json": "e26174abfe1fbc67bae4bec27aa64603159942b89aaac61d6fcbe94afe859297"
+  },
+  "reviews": [
+    {
+      "role": "Statement fidelity",
+      "ai_authored": true,
+      "report": "evidence/reviews/statement-fidelity.json",
+      "sha256": "a303a049b60e7f31cfdc0ec6144101bf42c111adfa9f2af0afe323f77e83feed"
+    },
+    {
+      "role": "Mathematical proof and statement review",
+      "ai_authored": true,
+      "report": "evidence/reviews/mathematical-correctness.json",
+      "sha256": "a4411f1a85d95067be86c99974c41f26465a6efdf7223f3d36321f0c1242c9c8"
+    },
+    {
+      "role": "Verification account, clarity and provenance",
+      "ai_authored": true,
+      "report": "evidence/reviews/clarity-and-provenance.json",
+      "sha256": "c86cc8b62a7cb9551f8ace715883ca7872ab4af333cd36576cea4d3906d26dab"
+    }
+  ],
+  "coverage": "Prior complete Challenge/Solution reads plus all exact layout, canonical-witness and three-command cache-boundary diffs; author/imported-body/shared-strategy exclusions remain explicit; no full transitive AI audit or human certification.",
+  "actual_whole_current_files_reread": false,
+  "current_source_coverage_via_prior_complete_reads_and_exact_diff": true,
+  "blocking_issues_in_original_gate": [],
+  "prior_review_document_sha256": {
+    "audit/ai_final45_mathematical_review.json": "be5fd4c94a0d30d3c3bdede4f26480811d16d7f1ce672ecd2103d2c62cecd6ba",
+    "audit/ai_full_paper_final_pair_source_inventory_review.json": "7654b5a21ffe3a5f4dc18f0f465656e1418a8af5d09d791d2bf8c0b4443474da",
+    "audit/ai_main_submission_lean_reuse_review.json": "8ead01d6409ba4f74a56da3ddc810f97e27828efb07b6ec4d6737f4209b31d1a",
+    "audit/ai_obstruction_submission_mathematical_review.json": "70052789fb11f5e6a8c5578b839f7881680b02b48a58ed1c5c878f6b5324590c",
+    "audit/ai_closed_statements_l1_mathematical_review.json": "1d3ba47ec04b9e0e66191d86ceb7e6ecb190e9406b92545d4cddab54db356693",
+    "audit/ai_closed_main_stopping_source_inventory_review.json": "b20a852a89979c124fdbfb838932e85e70f9cc95e370763dd9d4ff6371b41c4b",
+    "audit/ai_actual_l1_endpoint_main_data_source_inventory_review.json": "818f04b328d36d073d22fd4b9fe0086e7ac3b18cefa314dcdc15d338be5b1e17",
+    "audit/ai_l1_finite_nonembedding_snowflake_mathematical_review.json": "3899225bd701905bdbca14f78b7e683e6abc40876def7fefaaa8b5add102afc4",
+    "audit/full_paper_inlining_manifest.json": "ca9f2e9c360d177fe8860f4b5cb0459d3330d125932ecb25168a671b9b57c744",
+    "audit/full_paper_interface_installation.json": "c5da827d4abe3b26a869f7fee39508637f7feaf2f97c61af60437c388df3d57e",
+    "audit/ai_final45_mathematical_review_current_coverage.json": "b06037fbb9724d4bc9a318164fb2f798e56b5ab161492b227e8bbde237bf1774",
+    "audit/ai_full_paper_final_pair_repair_source_inventory_review.json": "7989889cefa5f6cf804d090d5cef15a4863ecd706126aa4d5a482f8b1e76f434",
+    "audit/full_paper_challenge_layout_correction.json": "3591c78bb71abcfd81e8399b5a4a9a3aedf73de8a1f27d3a107d74c509260f8b",
+    "audit/ai_final45_cache_boundary_mathematical_review.json": "a4411f1a85d95067be86c99974c41f26465a6efdf7223f3d36321f0c1242c9c8",
+    "audit/ai_final45_cache_boundary_source_inventory_review.json": "a303a049b60e7f31cfdc0ec6144101bf42c111adfa9f2af0afe323f77e83feed",
+    "audit/ai_final45_named_witness_mathematical_review.json": "3cd33877e677b90f099249afae3d3413fe180170517977805e10e214b0924389",
+    "audit/ai_final45_named_witness_source_inventory_review.json": "60ba1024097bb7a601f2d949350d28f8d3a7a7515ec1153d9610b0072a541fa7",
+    "audit/ai_final45_exact_dictionary_mathematical_review.json": "891b6c8a27a338255e98c35a542958971877d3be25c196e3fe785211bdab4d3b",
+    "audit/ai_final45_exact_dictionary_source_inventory_review.json": "9fb1d7393e701f1e1be1e9c9a8f62de3ac475e2fdef144764b2f51246b6a390f",
+    "audit/ai_named_witness_refinement_driver_source_inventory_review.json": "6187e81ccf59f4eb7124d1ba5e7c99e6b52523d1bafb6dca719a718c3d733f90",
+    "audit/ai_verification45_template_cache_boundary_lean_reuse_review.json": "c86cc8b62a7cb9551f8ace715883ca7872ab4af333cd36576cea4d3906d26dab",
+    "audit/full_paper_named_witness_refinement.json": "17178d8f8250a6023b7fc25d4591ba24adf6fb74481bd4dcab3437ef6b36b8d6",
+    "audit/full_paper_cache_boundary_refinement.json": "1a772280752e6f352cef1f27fafd6d30066bc92719da51db080c3256c9695de8"
+  },
+  "note": "Earlier report hashes identify the completed review chain. Development preimages and earlier checkpoint files are intentionally not distributed. These AI reports predate the separately recorded author attestation and the source-only packaging. No independent human peer review or complete transitive AI implementation audit is claimed."
+}

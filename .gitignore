@@ -1,0 +1,15 @@
+.lake/
+.tmp/
+.verification/
+.venv/
+__pycache__/
+*.py[cod]
+*.olean
+*.ilean
+*.olean.private
+*.olean.server
+*.o
+*.obj
+*.export
+.DS_Store
+Thumbs.db

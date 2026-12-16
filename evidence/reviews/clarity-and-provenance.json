@@ -1,0 +1,106 @@
+{
+  "kind": "Bounded AI source-clarity and pinned canonical API review; persistence of already completed findings",
+  "reviewer": "lean_reuse_review Codex AI",
+  "reviewer_is_ai": true,
+  "human_expert_certification": false,
+  "verdict": "No blocker found within the two completed source-only scopes",
+  "new_review_or_reread_performed_during_persistence": false,
+  "authorship_and_prior_participation": {
+    "template_author": "Root Codex AI",
+    "cache_boundary_mechanism_origin": "Root identified the canonical auxiliary-lemma-cache boundary repair",
+    "reviewer_contributions": [
+      "Earlier mathematical and interface strategy discussions",
+      "Authored mathematical suppliers including the arbitrary-measure L1 endpoint",
+      "Authored foundational witness repair proposals",
+      "Authored interface integration and recovery-driver code",
+      "Authored the raw/ancestry diagnostic probe and the API-only cache-reset probe"
+    ],
+    "excluded_from_independent_proof_or_derivation_credit": [
+      "The reviewer-authored suppliers, foundational witnesses, integration, drivers and probes",
+      "Shared strategy and earlier planning",
+      "Root's discovery of the cache-boundary repair",
+      "Imported/transitive proof bodies not actually reviewed in these two scopes"
+    ]
+  },
+  "completed_reviews": [
+    {
+      "scope": "Complete verification-template clarity/fidelity review",
+      "path": ".tmp/VERIFICATION45-template.md",
+      "sha256": "fb8b58b035ece144d343ec4b50dac3ba33e8bf3212c24e8652ea18cd0726fe1d",
+      "physical_lines": 80,
+      "bytes": 9694,
+      "complete_file_read": true,
+      "verdict": "No source-clarity or scope blocker",
+      "findings": [
+        "Clearly distinguishes the initial failed clean build, the 300.392-second definition mismatch before kernel acceptance, the intermediate 64.286-second/8025-report refinement, and the then-current 67.299-second/8027-report build and axiom checks.",
+        "Final Comparator, negative-control, structural-audit and metadata outcomes remain explicit placeholders at the reviewed hash; their actual success was not inferred.",
+        "Historical six-result/38-target evidence is not promoted to the final 13-numbered-result/45-target interface.",
+        "Correctly distinguishes 13 numbered results from 32 selected supporting targets and from cited background or informal intermediate claims.",
+        "Faithfully states the arbitrary-measure H5 L1 endpoint, joint source witnesses, strict all-centre Riemannian volume conclusions and actual source metrics.",
+        "Explicitly uses the displayed common-ambient pointed convergence relation and disclaims a separately proved equivalence with an external GHSpace-library definition.",
+        "States the sharp-volume upper exponents and does not claim a matching lower asymptotic.",
+        "Explicitly disclaims a complete 1297-source transitive AI audit, human expert certification and hosted Palomar acceptance or registration.",
+        "AI roles, prior authorship/shared-planning exclusions and original-source attribution are disclosed."
+      ],
+      "evidence_limit": "Native times, counts and outcomes in this template were author-recorded contextual inputs, not independently inspected native proof evidence.",
+      "later_document_changes": "Mechanical filling of receipt placeholders and a later cache-repair paragraph were not reread as part of this persisted exact-hash review; no new full-file review credit is implied."
+    },
+    {
+      "scope": "Pinned auxiliary-lemma-cache API and structural effect assessment",
+      "canonical_source": ".lake/geometry-elan/toolchains/leanprover--lean4---v4.37.0-rc2/src/lean/Lean/Meta/Tactic/AuxLemma.lean",
+      "canonical_source_sha256": "a48e1a8c42503bf86f0edc9682ab95eb628f6f5608fcb3a3a80abb9b8e6c3c88",
+      "canonical_attribution": {
+        "copyright": "Microsoft Corporation 2021",
+        "author": "Leonardo de Moura",
+        "license": "Apache-2.0"
+      },
+      "read_scope": [
+        "AuxLemma.lean public declarations, cache registration, mkAuxLemma and its cache/addDecl path (first 160-line read covered the complete short module)",
+        "Relevant Environment.lean registerEnvExtension/modifyState implementation excerpts, including local branch1695-1696",
+        "Relevant AbstractNestedProofs.lean proof abstraction and mkAuxTheorem path excerpts"
+      ],
+      "valid_expression": "run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.modifyState env fun _ => {}",
+      "verdict": "No blocker to three Challenge-only cache resets at the new inline Data boundaries",
+      "findings": [
+        "auxLemmasExt is publicly declared as a nonpersistent EnvExtension initialized with the empty AuxLemmas state and asyncMode.local.",
+        "The canonical documentation explicitly states that this cache is not stored in .olean files.",
+        "The local modifyState branch changes only base.private.extensions; it directly changes neither the declaration map, instance registry nor options.",
+        "Clearing this cache prevents reuse of an auxiliary proof owner from an earlier inlined module and reproduces the initially empty cache of independently imported standalone Data.",
+        "mkAuxLemma still creates declarations through ordinary addDecl with its existing unsafe/safe handling; later generated proofs remain subject to the normal kernel checks.",
+        "The command adds no mathematical hypothesis, axiom, definition exception or generated-proof-name spoof and does not bypass the standard Comparator.",
+        "Full normalized ConstantInfo fidelity and the standard builtin Lean plus con-ron plus NanoDa Comparator remain required acceptance steps."
+      ],
+      "reviewer_api_only_test": {
+        "path": ".tmp/ProbeAuxLemmaCacheReset.lean",
+        "sha256": "c9ac6056751c17c01e17fea05ad6feb7871ac8ec794d324ab7c7169ca3fce71f",
+        "import": "Lean",
+        "command": ".lake/geometry-elan/toolchains/leanprover--lean4---v4.37.0-rc2/bin/lean.exe .tmp/ProbeAuxLemmaCacheReset.lean",
+        "exit_code": 0,
+        "recorded_seconds": 8.1995212,
+        "scope": "API-only local probe, no owned imports; validated the reset expression and a following cache.lemmas.isEmpty check",
+        "owned_proof_rebuild": false,
+        "challenge_or_solution_environment_load": false
+      },
+      "existing_import_visibility": {
+        "parent_reported_exact28_import_api_test_passed": true,
+        "parent_report_path": "logs/full45-cache-boundary-api06-launch.json",
+        "parent_reported_source_sha256": "39fccaba3894aa69a45ce3a373cbea617cbf43bcac45945600ba16b46bd27e0b",
+        "parent_reported_exit_code": 0,
+        "parent_reported_seconds": 15.088,
+        "extra_import_required": false,
+        "independent_native_validation_claim": false,
+        "note": "The parent-reported actual exact28-import test superseded the reviewer's earlier incomplete public-import-graph visibility uncertainty."
+      }
+    }
+  ],
+  "global_exclusions": {
+    "production_file_edits_in_this_review": false,
+    "ssh_or_remote_execution_by_reviewer_in_these_scopes": false,
+    "owned_proof_compile_or_replay_by_reviewer": false,
+    "independent_inspection_of_native_proof_logs_archives_or_comparator_output": false,
+    "axiom_or_kernel_acceptance_certified": false,
+    "full_transitive_proof_audit": false,
+    "all_informal_or_literature_claims_verified": false,
+    "hosted_submission_or_registration_performed": false
+  }
+}

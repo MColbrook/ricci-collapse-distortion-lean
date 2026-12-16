@@ -1,0 +1,26 @@
+{
+  "kind": "Exact positive export validated by the standard Comparator and all three kernels, reusable only with unchanged source/dependency/toolchain/checker hashes",
+  "export_path": "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.tmp/positive45-kernel-input/Solution.export",
+  "export_sha256": "b3948ba25642b8feb88972bde408a9c3d3b49d87ac922eae4c15083a5901d377",
+  "bytes": 1161492544,
+  "positive_comparator_log_sha256": "cb81ced4734de033aa025d9fd8b5baa0e8989fd3e947abc999e40de917207cbf",
+  "source_snapshot_at_positive_completion_sha256": "d4ee25080f9c4dc5b29d0367b1e42ea41de8ec09645889c96ec236acf2e931f9",
+  "positive_comparator_command": {
+    "argv": [
+      "python3",
+      "scripts/run_checked.py",
+      "comparator"
+    ],
+    "exit_code": 0,
+    "seconds": 1006.346
+  },
+  "conron_accepted_declarations": 102567,
+  "kernel_markers": [
+    "con-ron kernel accepts the solution",
+    "nanoda kernel accepts the solution",
+    "Lean default kernel accepts the solution",
+    "Your solution is okay!"
+  ],
+  "preserved_input_receipt_sha256": "605eea4938695979d795c3dc5d2acd6291ed79394bbdf2121ff74b279d3d217e",
+  "validation_receipt_sha256": "cb46621a618f1938536c1a6ca286752103f0f4e23a160a01eb4b272eaba7fae3"
+}

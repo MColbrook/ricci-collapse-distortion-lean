@@ -1,0 +1,28 @@
+name = "RicciVerification"
+version = "0.1.0"
+defaultTargets = ["Solution", "Challenge", "Axioms"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "a7bad5ae42e320dcf36ebf887120108d5239c727"
+
+[[lean_lib]]
+name = "RicciVerification"
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Axioms"
+roots = ["Axioms"]
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti.git"
+rev = "c7c4564a2d2b8569c6b0b754ab2de02515355909"

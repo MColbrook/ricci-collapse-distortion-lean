@@ -1,0 +1,336 @@
+{
+  "kind": "Direct semantic statement-fidelity audit; AI-authored",
+  "date_recorded": "2026-12-16",
+  "reviewer": "OpenAI Codex primary assistant (AI)",
+  "independent_of_prior_implementation": false,
+  "prior_implementation_and_packaging_involvement": true,
+  "source_manuscript_sha256": "2992b868b41e95474a958685ad99224b18cb6a794be3421d73e5311ae0625249",
+  "source_manuscript_distributed": false,
+  "reviewed_inputs_sha256": {
+    "Challenge.lean": "70c2d21aeac90823f70e24f2fe0f8ac12ac3ac104f9760e58a7604b6bd7d1367",
+    "Solution.lean": "7d0272d8c50dabc5dac2389840ba0946210c498bc5d6e660dc946a79a5158e2e",
+    "comparator.json": "e26174abfe1fbc67bae4bec27aa64603159942b89aaac61d6fcbe94afe859297",
+    "RicciVerification/SubmissionData.lean": "ccb55361288c84de612573753f862308f94aa88475020df9b2eba2e052d9d88f",
+    "RicciVerification/PointedSubmissionData.lean": "1dc6e342c163de4f905c69c614a5a3cb10dbc94a9bf4f62060ca52944de24805",
+    "RicciVerification/BlowdownSubmissionData.lean": "4d00a00c6861e15011fdde90f75580871ce46379311cb7faaa342768402834ad",
+    "RicciVerification/MainSubmissionData.lean": "66b96db51f0fb9e03bfa41f2b91b406bd0528778e0601c7f8167491c71dc31f3",
+    "RicciVerification/ClosedMainSubmissionData.lean": "b5808062054072870594e7a48395afa6391e3284051f45c7dda0351cac766527",
+    "RicciVerification/ObstructionSubmissionData.lean": "7618e8258ff9280cdb67e608d87aca361e22ea0776c0488ebe343496c1d111bd"
+  },
+  "direct_whole_current_Challenge_read": true,
+  "challenge_lines": 984,
+  "numbered_result_count": 13,
+  "supporting_target_count": 32,
+  "read_scope": "All current Challenge statements and concrete definitions; readable result-predicate definitions; all numbered manuscript statements and relevant source conventions/model/formulas. Solution exported statements are tied to Challenge by the existing accepted exact-source Comparator record. No new whole transitive proof-body review.",
+  "result": "No mathematical statement mismatch identified under the documented conventions.",
+  "interface_qualifications": [
+    "Pointed GH is the displayed proper common-ambient ball formulation; no separately kernel-checked bridge to an external pointed-GH API is claimed.",
+    "Theorem 1.3 concerns the constructed examples and is combined with the open conclusions on the same selected metric; it is not universal over arbitrary unrelated metrics.",
+    "Scalar Ls uses real Lp and arbitrary measures; the Hilbert clauses cover real and complex fields.",
+    "Theorem 1.2 records the lower distortion bounds eventually; a common tail of its existential metric/projection/set sequences gives an every-index version without changing the mathematical existence conclusion."
+  ],
+  "source_locator_corrections": [
+    {
+      "result": "N03",
+      "old_locator": "86--94",
+      "correct_locator": "86--93"
+    },
+    {
+      "result": "N04",
+      "old_locator": "148--153",
+      "correct_locator": "148--152"
+    },
+    {
+      "result": "N06",
+      "old_locator": "296--304",
+      "correct_locator": "296--303"
+    },
+    {
+      "result": "N11",
+      "old_locator": "637--659",
+      "correct_locator": "637--661"
+    },
+    {
+      "result": "N12",
+      "old_locator": "788--798",
+      "correct_locator": "788--799"
+    }
+  ],
+  "source_hypotheses_and_conclusions_preserved": true,
+  "proof_inputs_changed": false,
+  "proof_replay_performed": false,
+  "target_assessments": [
+    {
+      "declaration": "RicciVerification.Checked.scalar_domains",
+      "source_claim": "Equation (2.1): original scalar definitions and domains",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.scalar_derivatives",
+      "source_claim": "Proof of Lemma 2.1: exact first derivatives",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.scalar_ratios",
+      "source_claim": "Proof of Lemma 2.1: logarithmic derivatives, r != 0 for f",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.parameters",
+      "source_claim": "Proof of Lemma 2.1: coefficient bounds, L >= 100",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.radial_loss",
+      "source_claim": "Proof of Lemma 2.1: exact rational loss below 2.06",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.group_lower",
+      "source_claim": "Equation (2.4): algebraic group coefficient bound 2.45 Q",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.horizontal_positive",
+      "source_claim": "Proof of Lemma 2.1: horizontal coefficient expression",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.central_positive",
+      "source_claim": "Proof of Lemma 2.1: central coefficient expression",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.radial_margin",
+      "source_claim": "Proof of Lemma 2.1: radial coefficient expression",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.radial_at_radius",
+      "source_claim": "Proof of Lemma 2.1: substitute actual L(r) and v(r)",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.heisenberg_laws",
+      "source_claim": "Section 2: concrete Heisenberg multiplication and inverse",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.dilation",
+      "source_claim": "Section 3: Heisenberg dilation preserves multiplication",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.rectangle",
+      "source_claim": "Introduction and Section 4: rectangle commutator central area",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.qi_pair",
+      "source_claim": "Paragraph following Theorem 1.3: absorb QI additive error",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.qi_distortion",
+      "source_claim": "Paragraph following Theorem 1.3: common-scale bound 4 A^2",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.qi_obstruction",
+      "source_claim": "Section 7: abstract separated-configuration implication",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.source_lemma_2_1",
+      "source_claim": "Lemma 2.1: exact smooth complete metric and positive actual Ricci everywhere",
+      "role": "full numbered result",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.source_proposition_3_1",
+      "source_claim": "Proposition 3.1: uniform horizontal and central ambient distances",
+      "role": "full numbered result",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.source_lemma_3_2",
+      "source_claim": "Lemma 3.2: uniform pair distances on the actual dilated integer word balls",
+      "role": "full numbered result",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.appendix_hilbert_vertical",
+      "source_claim": "Appendix: complete Hilbert vertical inequality",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.hilbert_finite_obstruction",
+      "source_claim": "Proposition 4.1: complete Hilbert component",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.hilbert_no_quasi_isometry",
+      "source_claim": "Theorem 1.1: actual Hilbert nonembedding component",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.finite_cardinality_growth",
+      "source_claim": "Source finite configurations: actual uniform cardinality growth",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.finite_cardinality_diverges",
+      "source_claim": "Source finite configurations: cardinalities diverge",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.finite_log_cardinality",
+      "source_claim": "Section 7: logarithmic cardinality reformulation",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.finite_ls_upper",
+      "source_claim": "Proposition 7.1: finite scalar Ls upper component",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.compact_geometry_and_volume",
+      "source_claim": "Proposition 5.1: compact geometry, normalization, volume and GH components",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.banach_finite_obstruction",
+      "source_claim": "Proposition 4.1: original power-convex Banach finite clause",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.banach_no_quasi_isometry",
+      "source_claim": "Theorem 1.1: original power-convex Banach no-QI component",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.hilbert_snowflake_obstruction",
+      "source_claim": "Corollary 7.2: Hilbert snowflake lower component",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.source_proposition_5_2",
+      "source_claim": "Proposition 5.2: full compact comparison result",
+      "role": "full numbered result",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.finite_ls_lower",
+      "source_claim": "Proposition 7.1: finite scalar Ls sharp lower component",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.ls_no_quasi_isometry",
+      "source_claim": "Theorem 1.1: scalar Ls no-QI component",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.source_proposition_5_1",
+      "source_claim": "Proposition 5.1: full compact models and convergence",
+      "role": "full numbered result",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.finite_l1_upper_m1",
+      "source_claim": "Proposition7.1: exceptional actual scalar L1 upper endpoint, m=1",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.whole_source_snowflake_embedding",
+      "source_claim": "Section6 doubling background and Corollary7.2: whole-source snowflake existence",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.source_proposition_6_1",
+      "source_claim": "Proposition 6.1: full displayed blowdown classification and uniform model embeddings",
+      "role": "full numbered result",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.source_sharp_volume_bounds",
+      "source_claim": "Section5 compact-family construction: sharp raw and diameter-normalized volume upper rates, TeX lines479-484",
+      "role": "supporting target",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.source_theorem_1_1",
+      "source_claim": "Theorem1.1: full complete positive-Ricci examples and all pointed-limit embeddings",
+      "role": "full numbered result",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.source_theorem_1_2",
+      "source_claim": "Theorem1.2: full closed sequences with common projections and same finite fibres",
+      "role": "full numbered result",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.source_theorem_1_3",
+      "source_claim": "Theorem1.3: same chosen examples and same escaping finite configurations",
+      "role": "full numbered result",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.source_proposition_4_1",
+      "source_claim": "Proposition 4.1: original power-convex Banach and arbitrary-measure H5 L1 lower bounds",
+      "role": "full numbered result",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.source_corollary_5_3",
+      "source_claim": "Corollary 5.3: strict all-centre volume and joint Hilbert/L1 obstruction",
+      "role": "full numbered result",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.source_proposition_7_1",
+      "source_claim": "Proposition 7.1: full finite Ls profile and distinct L1 endpoints",
+      "role": "full numbered result",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    },
+    {
+      "declaration": "RicciVerification.Checked.source_corollary_7_2",
+      "source_claim": "Corollary 7.2: whole-model Hilbert and arbitrary-measure L1 snowflake lower bounds",
+      "role": "full numbered result",
+      "assessment": "No statement-fidelity mismatch identified in direct Challenge/source reading; see the detailed report for the exact scope and conventions."
+    }
+  ],
+  "detailed_report": "audit/statement_fidelity.md",
+  "detailed_report_sha256": "1eb7508315303241c015c2e57cbf7be2b9541c15b2bef7128dc8f1751b5d9769"
+}

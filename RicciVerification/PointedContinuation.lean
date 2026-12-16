@@ -1,0 +1,42 @@
+module
+
+public import RicciVerification.PointedNativeNorms
+public import RicciVerification.PointedBallDistance
+public import RicciVerification.PointedCoverage
+public import RicciVerification.PointedGrowingInjectivity
+public import RicciVerification.PointedGrowingScalarBounds
+public import RicciVerification.MetricLocalInverseDistance
+
+/-! Native checking aggregate for the actual pointed-chart continuation.
+Fixed-compact smooth and ambient-distance convergence and actual ball
+coverage are checked here; growing metric transfer remains separate. -/
+
+#print axioms RicciVerification.Pointed.pullbackTensor_eq_family
+#print axioms RicciVerification.Pointed.native_chart_metric_eq_family
+#print axioms RicciVerification.Pointed.family_zero
+#print axioms RicciVerification.Pointed.pullbackTensor_smooth_limit
+#print axioms RicciVerification.Pointed.pullbackTensor_uniform_limit
+#print axioms RicciVerification.Pointed.sphereMap_eventually_injective_neighbourhood
+#print axioms RicciVerification.Pointed.sphereMap_mfderiv_injective_of_lower
+#print axioms RicciVerification.Pointed.sphereMap_isLocalDiffeomorphAt_of_lower
+#print axioms RicciVerification.Pointed.exists_partialDiffeomorph_of_lower
+#print axioms RicciVerification.Pointed.sphereMap_native_norm_bounds
+#print axioms RicciVerification.Pointed.growing_sphereMap_injOn
+#print axioms RicciVerification.Geometry.edist_le_mul_of_norm_mfderiv_le_on_eball
+#print axioms RicciVerification.Geometry.edist_le_mul_of_norm_le_mfderiv_on_compact_eball
+#print axioms RicciVerification.Geometry.ambient_edist_two_sided_on_compact_eball
+
+#print axioms RicciVerification.Pointed.ambient_edist_comparison_on_compact_ball
+#print axioms RicciVerification.Pointed.ambient_dist_comparison_on_closedBall
+
+#print axioms RicciVerification.Pointed.pullbackTensor_eventually_relative_bounds
+#print axioms RicciVerification.Pointed.pullbackTensor_eventually_norm_square_bounds
+#print axioms RicciVerification.Pointed.sphereMap_eventually_partialDiffeomorph
+#print axioms RicciVerification.Pointed.sphereMap_eventually_partialDiffeomorph_on_open
+#print axioms RicciVerification.Pointed.sphereMap_eventually_ambient_dist_bounds
+
+#print axioms RicciVerification.Pointed.sphereMap_preimage_edist_bound
+#print axioms RicciVerification.Pointed.sphereMap_eventually_ball_coverage
+
+#print axioms RicciVerification.Pointed.growing_radial_scale_error
+#print axioms RicciVerification.Pointed.growing_hopf_Q_bounds

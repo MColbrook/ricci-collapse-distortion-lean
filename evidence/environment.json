@@ -1,0 +1,284 @@
+{
+  "project_toolchain": "leanprover/lean4:v4.37.0-rc2",
+  "mathlib_toolchain": "leanprover/lean4:v4.37.0-rc2",
+  "tau_ceti_toolchain": "leanprover/lean4:v4.37.0-rc2",
+  "versions": {
+    "lean": {
+      "argv": [
+        "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/geometry-elan/toolchains/leanprover--lean4---v4.37.0-rc2/bin/lean",
+        "--version"
+      ],
+      "output": "Lean (version 4.37.0-rc2, x86_64-unknown-linux-gnu, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea, Release)\n"
+    },
+    "lake": {
+      "argv": [
+        "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/geometry-elan/toolchains/leanprover--lean4---v4.37.0-rc2/bin/lake",
+        "--version"
+      ],
+      "output": "Lake version 5.0.0-src+97c12b4 (Lean version 4.37.0-rc2)\n"
+    }
+  },
+  "executables": {
+    "lean": {
+      "path": "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/geometry-elan/toolchains/leanprover--lean4---v4.37.0-rc2/bin/lean",
+      "sha256": "d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490"
+    },
+    "lake": {
+      "path": "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/geometry-elan/toolchains/leanprover--lean4---v4.37.0-rc2/bin/lake",
+      "sha256": "2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429"
+    },
+    "leanexport": {
+      "path": "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/geometry-elan/toolchains/leanprover--lean4---v4.37.0-rc2/bin/leanexport",
+      "sha256": "4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542"
+    },
+    "leanchecker": {
+      "path": "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/geometry-elan/toolchains/leanprover--lean4---v4.37.0-rc2/bin/leanchecker",
+      "sha256": "437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0"
+    },
+    "nanoda_bin": {
+      "path": "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/geometry-elan/toolchains/leanprover--lean4---v4.37.0-rc2/bin/nanoda_bin",
+      "sha256": "5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe"
+    },
+    "con-ron": {
+      "path": "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/geometry-elan/toolchains/leanprover--lean4---v4.37.0-rc2/bin/con-ron",
+      "sha256": "ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de"
+    }
+  },
+  "dependencies": [
+    {
+      "name": "TauCeti",
+      "url": "https://github.com/TauCetiProject/TauCeti.git",
+      "revision": "c7c4564a2d2b8569c6b0b754ab2de02515355909",
+      "tracked_source_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/TauCeti",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/TauCeti",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ]
+    },
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "revision": "a7bad5ae42e320dcf36ebf887120108d5239c727",
+      "tracked_source_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/mathlib",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/mathlib",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ]
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "revision": "10a034bc597af9a00d9a375e525ec4a2cc927a07",
+      "tracked_source_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/plausible",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/plausible",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ]
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "revision": "ea7f49dfb79d83c4be55752d361cac9a90586fb4",
+      "tracked_source_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/LeanSearchClient",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/LeanSearchClient",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ]
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "revision": "8ed31b1765ebc5b43f2076e6c166c578db04cc12",
+      "tracked_source_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/importGraph",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/importGraph",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ]
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "revision": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a",
+      "tracked_source_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/proofwidgets",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/proofwidgets",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ]
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "revision": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+      "tracked_source_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/aesop",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/aesop",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ]
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "revision": "7a1919c71246628c549c802b971212a21af77eb3",
+      "tracked_source_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/Qq",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/Qq",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ]
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "revision": "9366b6c3c179c5467e413af7137bd07c5e3b573b",
+      "tracked_source_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/batteries",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/batteries",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ]
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "revision": "ede83ee5d3be8ccd213d851768a67f53536c52b1",
+      "tracked_source_clean": true,
+      "commands": [
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/Cli",
+          "rev-parse",
+          "HEAD"
+        ],
+        [
+          "git",
+          "-C",
+          "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/exploration/RicciModern/.lake/packages/Cli",
+          "status",
+          "--porcelain",
+          "--untracked-files=no"
+        ]
+      ]
+    }
+  ],
+  "comparator_implementation_sources": {
+    "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/geometry-elan/toolchains/leanprover--lean4---v4.37.0-rc2/src/lean/lake/Lake/CLI/Check.lean": "d238969376d98e3c408487b31ae5b82f5cdefab6e8f03d0217071954e2e9a1fb",
+    "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/geometry-elan/toolchains/leanprover--lean4---v4.37.0-rc2/src/lean/lake/Lake/Check/Compare.lean": "72078cec3704c5f6c22b3e6cafafeabc3f60b93a21d69d07badb77c785b90b3b",
+    "/home/mjc249/ricci_palomar_verification_2026_12_12/.lake/geometry-elan/toolchains/leanprover--lean4---v4.37.0-rc2/src/lean/Lean/Meta/AbstractNestedProofs.lean": "0c15c160c399770e90c209bfd23944855dd888811ab7cf4aa0a3e81ec7bf92df"
+  }
+}
