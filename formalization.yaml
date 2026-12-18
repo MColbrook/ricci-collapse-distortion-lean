@@ -9,13 +9,31 @@ classification:
   - 53C23
   - 51F30
   - 46B85
-related_formalizations: []
+related_formalizations:
+- id: https://github.com/leanprover-community/mathlib4/tree/a7bad5ae42e320dcf36ebf887120108d5239c727
+  relationship: builds-on
+  note: Reuses Mathlib's checked proofs and APIs for logarithms and real powers, exact arithmetic,
+    smooth manifolds and Riemannian distances, measure and integration, Hilbert and finite-dimensional
+    linear algebra, metric completion, compactness, topology and bi-Lipschitz constructions. This is
+    the pinned dependency revision used for Lean v4.37.0-rc2 checking; individual suppliers and
+    Apache-2.0 notices are recorded in ATTRIBUTION.md and source headers.
+- id: https://github.com/TauCetiProject/TauCeti/tree/c7c4564a2d2b8569c6b0b754ab2de02515355909
+  relationship: adapts
+  note: Reuses Tau Ceti's connection, curvature, Ricci, Hessian, local-isometry, sphere, warped-product,
+    Hermite and Gaussian proofs. This is the pinned dependency revision used for checking.
+    RicciVerification/MetricTensor.lean adapts the coercive metric constructor and tangent trivialization
+    helper from the distinct original revision 1f9b4414105d86e487a4ac4c3d3397076a44d0d2; the original
+    copyright, author and Apache-2.0 notices are retained. See ATTRIBUTION.md and source headers.
 project:
   name: 'Positive Ricci curvature, collapse, and Euclidean distortion: a Lean formalization'
   description: A Lean formalization of the paper's 13 numbered results on positive Ricci curvature, collapse,
     and embedding distortion, together with 32 supporting targets. The results include complete positive-Ricci
     examples with no quasi-isometric embedding into Hilbert space, closed collapsing families and sharp
-    finite distortion estimates. The volume-dependent examples require any distortion bound in Eriksson-Bique's
+    finite distortion estimates. It classifies pointed limits at infinity, including moving basepoints,
+    with a uniform Euclidean distortion bound for those limits. It also proves Euclidean embedding
+    existence for whole-space snowflakes and Hilbert and, where applicable, L1 distortion lower bounds
+    of order at least (1-alpha)^(-1/4) as the snowflake exponent alpha approaches one. The volume-dependent
+    examples require any distortion bound in Eriksson-Bique's
     Conjecture 1.11 to grow at least as c_d (log(1/v))^(1/4) as v tends to zero, for d >= 13. This is
     a necessary lower growth bound; it does not resolve the conjecture.
   authors:
@@ -38,24 +56,6 @@ sources:
     records this attestation.
   license: unknown; supplied source is not relicensed
   author_endorsement: participated
-- title: The Lean mathematical library (Mathlib), Lean v4.37.0-rc2
-  authors:
-  - The Mathlib community
-  id: https://github.com/leanprover-community/mathlib4/tree/a7bad5ae42e320dcf36ebf887120108d5239c727
-  type: formalization
-  relationship: background
-  license: Apache-2.0
-- title: 'Tau Ceti: Riemannian geometry and differential operators'
-  authors:
-  - The Tau Ceti contributors
-  id: https://github.com/TauCetiProject/TauCeti/tree/c7c4564a2d2b8569c6b0b754ab2de02515355909
-  type: formalization
-  relationship: adapts
-  license: Apache-2.0
-  note: Existing connection, curvature, Ricci, Hessian, local-isometry, sphere, warped-product, Hermite
-    and Gaussian proofs are reused. The adapted coercive metric constructor retains its original Apache-2.0
-    notice. Exact dependency revisions are in lake-manifest.json; attribution is in ATTRIBUTION.md and
-    source headers.
 status:
   scope: All 13 numbered results and 32 supporting targets are proved and compared in the final local
     45-target verification. Cited background and every informal intermediate assertion are not each separate
